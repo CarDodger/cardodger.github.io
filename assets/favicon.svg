@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><rect width="128" height="128" rx="29" fill="#fff0cf"/>
+  <!-- Two sectors and a single index leave open space around the coupe. -->
+  <g fill="#678d89">
+    <path d="M16.9 66.2 A47.2 47.2 0 0 1 75.8 18.5 L74.2 25.4 A40.1 40.1 0 0 0 24 65 Z"/>
+    <path d="M39.2 29.8 l4.1 -2.6 3.9 7.1 -3.6 2.4 Z"/>
+  </g>
+  <path fill="#d75033" d="M81.3 20.3 A47.2 47.2 0 0 1 108.4 47.9 L99 51 A37.4 37.4 0 0 0 78.1 29.7 Z"/>
+  <g transform="rotate(-16 65 72)">
+    <!-- Long hood, continuous fastback roof and two full wheel arches. -->
+    <path fill="#142b35" d="M17 74 L21 63 L29 63 Q35 61 44 54 Q48 51 55 51 H65 Q72 51 78 56 L85 62 L99 64 Q106 65 111 70 L112 75 L107 78 L102 78 C102 71 98 67 92 67 C85 67 81 72 81 78 H49 C49 71 45 67 38 67 C31 67 27 72 27 78 L18 78 Z"/>
+    <path fill="#fff0cf" d="M37 62 L48 55 Q51 54 56 54 H63 Q68 54 73 58 L78 62 Z"/>
+    <path fill="#fff0cf" d="M51 74 L70 70 L66 74 Z"/>
+    <g fill="#142b35">
+      <circle cx="38" cy="78" r="7.7"/>
+      <circle cx="92" cy="78" r="7.7"/>
+    </g>
+    <g fill="#fff0cf">
+      <circle cx="38" cy="78" r="3"/>
+      <circle cx="92" cy="78" r="3"/>
+    </g>
+  </g>
+  <!-- A wedge cut at the same angle as the sill echoes the original racing monogram. -->
+  <path fill="#d75033" d="M29 103 L62 92 L55 99 L35 106 Z"/>
+</svg>
